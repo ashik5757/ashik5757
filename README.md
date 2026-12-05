@@ -23,7 +23,7 @@
 
  -->
 
-# 📝 GitHub Stats:
+## 📝 GitHub Stats:
 
 <br>
 
