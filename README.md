@@ -10,13 +10,9 @@
 [![whatsapp](https://img.shields.io/badge/WhatsApp-25D366?logo=whatsapp&logoColor=white)](https://wa.me/01746848237/?text=Hi%21%20I%27m%20contacting%20you%20from%20GitHub%20profile.%20I%27m%20%3cusername%3e......)
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.gg/QWMQqjQW)
 
+<br>
 
-
-
-
-<br/>
-
-
+<!--
 <br>
 
 
@@ -25,8 +21,11 @@
 
 <br>
 
+ -->
 
 # 📝 GitHub Stats:
+
+<br>
 
 <div align="center">
 
@@ -35,10 +34,6 @@
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=ASHIK5757&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)<br/>
 
 </div>
-
-
-
-
 
 
 
